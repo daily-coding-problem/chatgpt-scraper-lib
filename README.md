@@ -43,7 +43,7 @@ A Selenium-based ChatGPT interaction automation library. This library allows you
 
 Before you begin, ensure you have met the following requirements:
 
-- Python 3.12 or higher.
+- Python 3.9 or higher.
 
 ## Installation
 
