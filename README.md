@@ -60,6 +60,12 @@ Run the tests with the following command:
 poetry run pytest
 ```
 
+The merge check runs the same tests locally with [Bellows](https://github.com/cinderwood-labs/bellows), from the Flox environment in `.flox/`. Commit your changes first, then run:
+
+```sh
+bellows verify --repository daily-coding-problem/chatgpt-scraper-lib --base origin/main --profile local
+```
+
 ## Learn More
 
 For more comprehensive details about the library's architecture, module usage, API reference, and advanced examples, please refer to the [DOCUMENTATION.md](.github/DOCUMENTATION.md) file in this repository.
