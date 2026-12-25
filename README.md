@@ -1,5 +1,5 @@
 <h1>
-  <img src="brand/logo.svg" width="44" height="44" align="absmiddle" alt=""> ChatGPT Scraper Library
+  <img src="brand/logo.svg" width="44" height="44" align="absmiddle" alt=""> Scraper Lib
 </h1>
 
 <p>
@@ -14,7 +14,7 @@
   <a href="chatgpt/browser.py"><img src="https://img.shields.io/badge/Selenium-browser-DDD7F4?style=flat-square&labelColor=211B42&logo=selenium&logoColor=DDD7F4" alt="Drives the browser with Selenium"></a>
   <a href="chatgpt/auth/generate_otp.py"><img src="https://img.shields.io/badge/PyOTP-two--step%20codes-DDD7F4?style=flat-square&labelColor=211B42" alt="Makes two-step codes with PyOTP"></a>
   <a href="tests"><img src="https://img.shields.io/badge/pytest-tests-DDD7F4?style=flat-square&labelColor=211B42&logo=pytest&logoColor=DDD7F4" alt="Tested with pytest"></a>
-  <a href=".pre-commit-config.yaml"><img src="https://img.shields.io/badge/Black-format-DDD7F4?style=flat-square&labelColor=211B42" alt="Formatted with Black"></a>
+  <a href=".pre-commit-config.yaml"><img src="https://img.shields.io/badge/Black-pre--commit-DDD7F4?style=flat-square&labelColor=211B42" alt="Black is set up in pre-commit"></a>
   <a href=".flox/env/manifest.toml"><img src="https://img.shields.io/badge/Flox-dev%20env-DDD7F4?style=flat-square&labelColor=211B42" alt="Developed and checked with Flox"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/PolyForm%20Shield%201.0.0-license-DDD7F4?style=flat-square&labelColor=211B42" alt="PolyForm Shield 1.0.0 license"></a>
 </p>

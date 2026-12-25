@@ -2,7 +2,8 @@
   "private": true,
   "scripts": { "build": "node build.js" },
   "dependencies": {
-    "geist": "1.5.1",
+    "@fontsource-variable/geist": "6.0.0",
+    "@fontsource-variable/geist-mono": "6.0.0",
     "puppeteer-core": "24.34.0"
   }
 }

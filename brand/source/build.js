@@ -55,12 +55,12 @@ async function items() {
   ];
 }
 
-const font = f => `data:font/woff2;base64,${fs.readFileSync(path.join(HERE, 'node_modules/geist/dist/fonts', f)).toString('base64')}`;
+const font = f => `data:font/woff2;base64,${fs.readFileSync(require.resolve(f)).toString('base64')}`;
 const avatar = () => `data:image/png;base64,${fs.readFileSync(path.join(HERE, 'avatar.png')).toString('base64')}`;
 
 const css = () => `
-@font-face{font-family:G;src:url(${font('geist-sans/Geist-Variable.woff2')});font-weight:100 900}
-@font-face{font-family:GM;src:url(${font('geist-mono/GeistMono-Variable.woff2')});font-weight:100 900}
+@font-face{font-family:G;src:url(${font('@fontsource-variable/geist/files/geist-latin-wght-normal.woff2')});font-weight:100 900}
+@font-face{font-family:GM;src:url(${font('@fontsource-variable/geist-mono/files/geist-mono-latin-wght-normal.woff2')});font-weight:100 900}
 *{box-sizing:border-box;margin:0;padding:0;font-variant-ligatures:none}
 body{width:${W}px;height:${H}px;background:#F7F5FF;color:#211B42;font-family:G;overflow:hidden;position:relative;-webkit-font-smoothing:antialiased}
 .edge{position:absolute;left:0;top:0;bottom:0;width:16px;background:#5145DD}
