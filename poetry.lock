@@ -1022,4 +1022,4 @@ h11 = ">=0.9.0,<1"
 [metadata]
 lock-version = "2.0"
 python-versions = "^3.9"
-content-hash = "7c61a8ce34f5b4070f063f4b950a241e5c24cdef085484d31d9025e8cf28f9a1"
+content-hash = "a0c6ea6747b1234fe6b4f6977e4ec5be0cecccd64ef53339853412d17177c49a"
