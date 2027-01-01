@@ -132,14 +132,15 @@ To securely store and pass credentials for test accounts to the ChatGPT scraper,
 
 3. **Generate the JSON Structure**
 
-   Run the `accounts_serializer.py` script with your account details to create the JSON structure:
+   Run the `accounts_serializer.py` script with your account details to create the JSON structure. Repeat `--secrets` once for each email, in the same order as `--emails`:
 
    ```sh
    poetry run python accounts_serializer.py \
        --emails test@company.com user@anothercompany.com \
        --passwords password123 userpassword456 \
        --providers basic google \
-       --secrets google:google-secret-abc chatgpt:chatgpt-secret-xyz github:github-secret-123 aws:aws-secret-789
+       --secrets google:google-secret-abc chatgpt:chatgpt-secret-xyz \
+       --secrets github:github-secret-123 aws:aws-secret-789
    ```
 
    This will generate a JSON structure similar to the following:
@@ -170,7 +171,7 @@ To securely store and pass credentials for test accounts to the ChatGPT scraper,
    To secure the credentials, encode the JSON structure into a base64 string:
 
    ```sh
-   echo -n '{"test@company.com": {"provider": "basic", "password": "password123", "secret": {"google": "google-secret-abc", "chatgpt": "chatgpt-secret-xyz"}}, "user@anothercompany.com": {"provider": "basic", "password": "userpassword456", "secret": {"github": "github-secret-123", "aws": "aws-secret-789"}}}' | base64
+   echo -n '{"test@company.com": {"provider": "basic", "password": "password123", "secret": {"google": "google-secret-abc", "chatgpt": "chatgpt-secret-xyz"}}, "user@anothercompany.com": {"provider": "google", "password": "userpassword456", "secret": {"github": "github-secret-123", "aws": "aws-secret-789"}}}' | base64
    ```
 
 5. **Using the Encoded Credentials**
